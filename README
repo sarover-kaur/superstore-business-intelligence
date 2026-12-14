@@ -1,0 +1,24 @@
+# Superstore Sales Analysis | Excel & Power BI
+
+## Project Overview
+An end-to-end retail analytics project analysing 9,994 Superstore records to evaluate sales performance, profitability, product trends and regional business performance.
+
+## Business Objectives
+Analyse overall sales and profitability.
+Identify top-performing products and categories.
+Evaluate regional sales performance.
+Examine monthly sales and profit trends.
+Analyse shipping mode distribution.
+
+## Tools & Technologies
+Microsoft Excel – Data analysis and preparation.
+Power Query – Data transformation.
+Power BI – Interactive dashboard development.
+DAX – KPI calculations and analytical measures.
+
+## Key Insights
+Identified top-performing products and categories.
+Evaluated regional sales contributions.
+Analysed sales and profitability trends.
+Examined shipping mode distribution.
+Identified variations in regional performance.
